@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.env/
+.envrc/
+
+# Streamlit
+.streamlit/
+
+# SQLite database (IMPORTANT: usually exclude local DB)
+database.db
+*.db
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Docker
+*.log
+
+# Temporary files
+*.tmp
+*.bak
